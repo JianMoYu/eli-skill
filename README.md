@@ -2,7 +2,7 @@
 
 Create a dead-simple, self-contained visual HTML explainer for any topic, tuned to one of four audience levels. Big pictures, very few words, inline SVG/CSS, zero external dependencies.
 
-A [WorkBuddy](https://www.workbuddy.cn/) skill.
+An [Agent Skill](https://agentskills.io/), usable by any agent that supports the SKILL.md format.
 
 ## Levels
 
@@ -15,11 +15,14 @@ A [WorkBuddy](https://www.workbuddy.cn/) skill.
 
 ## Install
 
-Copy the `eli` directory into your user skills folder:
+Copy the `eli` directory into your agent's skills folder:
 
 ```bash
-mkdir -p ~/.workbuddy/skills
-cp -r eli ~/.workbuddy/skills/
+# WorkBuddy
+mkdir -p ~/.workbuddy/skills && cp -r eli ~/.workbuddy/skills/
+
+# Claude Code
+mkdir -p ~/.claude/skills && cp -r eli ~/.claude/skills/
 ```
 
 (The `SKILL.md` lives in a folder named `eli`; name the folder accordingly.)
