@@ -15,6 +15,22 @@ All four target a smart adult; they differ in depth, not age.
 
 ## Install
 
+### npx skills (recommended)
+
+[Vercel's skills CLI](https://github.com/vercel-labs/skills) installs to any supported agent:
+
+```bash
+npx skills add JianMoYu/eli-skill --skill eli
+```
+
+Global, non-interactive (e.g. Claude Code + Codex):
+
+```bash
+npx skills add JianMoYu/eli-skill --skill eli -g -a claude-code -a codex -y
+```
+
+### Manual
+
 Copy the `eli` directory into your agent's skills folder:
 
 ```bash
