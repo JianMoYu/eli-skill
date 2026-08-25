@@ -28,9 +28,11 @@ Identify the audience level from the user's request:
 - "ELI12" / "explain like I'm 12" → **ELI12**
 - "ELI18" / "explain like I'm 18" → **ELI18**
 - "ELI25" / "explain like I'm 25" → **ELI25**
-- "ELI5" / no explicit level → **ELI5** (default)
+- "ELI5" / "explain like I'm 5" → **ELI5**
 
-If the topic itself is absent, ask for it before proceeding. If the level is genuinely ambiguous, default to ELI5 rather than asking.
+If no level is given, do **not** default to ELI5. Infer the most suitable level from the user: their wording, terminology, question depth, and any profile or history the agent holds. A curious adult learning a new field is usually best served by **ELI18** (or **ELI12** for a first intro); reserve **ELI5** for genuinely naive or explicitly playful requests.
+
+If the topic itself is absent, ask for it before proceeding. If the level still cannot be inferred with confidence, ask a one-line question ("给几岁的人讲？ELI5 / 12 / 18 / 25") rather than guessing.
 
 ## Levels
 

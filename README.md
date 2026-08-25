@@ -29,10 +29,10 @@ mkdir -p ~/.claude/skills && cp -r eli ~/.claude/skills/
 
 ## Usage
 
-Invoke with a topic — the level defaults to ELI5 when none is given:
+Invoke with a topic. When no level is given, the agent infers the most suitable level from your wording and context:
 
 ```
-$eli 为什么天空是蓝色的          → ELI5 (default)
+$eli 为什么天空是蓝色的          → inferred
 ELI12 光合作用是怎么回事          → ELI12
 explain like I'm 18 区块链        → ELI18
 ELI25 大语言模型的注意力机制       → ELI25
@@ -42,8 +42,9 @@ Each request produces one self-contained HTML page whose vocabulary, diagram com
 
 ## Output
 
-- Inline CSS and inline SVG only — no external JS/CSS/fonts/CDN.
-- Big, legible visuals with minimal text; pictures carry the explanation.
+- Inline CSS, SVG, and vanilla JS only — no external JS/CSS/fonts/CDN.
+- Big, legible visuals; pictures carry the explanation. Text density scales with level.
+- Progressive disclosure: lead with the big picture, tuck detail behind `<details>/<summary>` or click-to-reveal.
 - Mental model stays accurate — simplify, never mislead.
 
 ## License
