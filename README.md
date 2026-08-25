@@ -1,15 +1,17 @@
-# ELI — Visual Explainer Skill
+# ELI — Explainer Skill
 
-Create a dead-simple, self-contained visual HTML explainer for any topic, tuned to one of four audience levels. Big pictures, very few words, inline SVG/CSS/JS, zero external dependencies.
+Explain any topic to a smart adult who's new to it. A tight verbal walkthrough in chat first (the instant win), then a rendered comic-strip HTML graphic that tells the whole thing as one story. Inline SVG/CSS/JS, zero external dependencies.
 
 ## Levels
 
-| Level | Audience | Style | Goal |
+All four target a smart adult; they differ in depth, not age.
+
+| Level | Depth | Style | Goal |
 | :--- | :--- | :--- | :--- |
-| **ELI5** | Young child | Playful, simple words, everyday comparisons | Grasp the core idea with zero jargon |
-| **ELI12** | Middle school student | Clear, structured, basic terminology | Understand mechanisms without heavy math |
-| **ELI18** | High school graduate / college freshman | Technical terms, clear logic, background context | Grasp mechanisms, trade-offs, and science |
-| **ELI25** | Working professional / expert | Professional, precise, data, edge cases | Master the complete, practical reality |
+| **ELI5** | Zero topic knowledge | Plain, literal words; rationed analogy | Grasp the gist in seconds |
+| **ELI12** | First structured intro | Clear, basic terminology, labeled steps | Understand how it works without heavy math |
+| **ELI18** | Mechanisms & trade-offs | Technical terms, background context | Grasp the real mechanism and trade-offs |
+| **ELI25** | Professional & nuanced | Data, edge cases, dense analysis | Master the practical reality |
 
 ## Install
 
@@ -27,7 +29,7 @@ mkdir -p ~/.claude/skills && cp -r eli ~/.claude/skills/
 
 ## Usage
 
-Invoke with a topic. When no level is given, the agent infers the most suitable level from your wording and context:
+Invoke with a topic. When no level is given, the agent infers it from your wording and context:
 
 ```
 $eli 为什么天空是蓝色的          → inferred
@@ -36,13 +38,14 @@ explain like I'm 18 区块链        → ELI18
 ELI25 大语言模型的注意力机制       → ELI25
 ```
 
-Each request produces one self-contained HTML page whose vocabulary, diagram complexity, and depth match the selected level.
+Each request yields a verbal walkthrough in chat, then (when the topic has a flow) a rendered comic-strip HTML graphic.
 
 ## Output
 
-- Inline CSS, SVG, and vanilla JS only — no external JS/CSS/fonts/CDN.
-- Big, legible visuals; pictures carry the explanation. Text density scales with level.
-- Progressive disclosure: lead with the big picture, tuck detail behind `<details>/<summary>` or click-to-reveal.
+- Verbal walkthrough first; rendered graphic follows a beat later.
+- Graphic is a vertical stack of dead-simple scenes (comic strip), not a clever dashboard.
+- Panel titles read top→bottom as the whole story; each scene one action.
+- Inline CSS/SVG/vanilla JS only — no external dependencies.
 - Mental model stays accurate — simplify, never mislead.
 
 ## License
