@@ -64,17 +64,6 @@ Produce one self-contained HTML file. Requirements:
 - Visual scale, word count, and terminology must match the selected level.
 - Keep the mental model correct; simplify, never mislead.
 
-## Examples
-
-Map realistic requests to the correct level:
-
-- `eli 为什么天空是蓝色的` → **ELI5** (default; no level given)
-- `ELI12 光合作用是怎么回事` → **ELI12**
-- `explain like I'm 18 区块链` → **ELI18**
-- `ELI25 大语言模型的注意力机制` → **ELI25**
-
-Each request yields one self-contained HTML page whose vocabulary, diagram complexity, and depth match the selected level.
-
 ## Presentation
 
 Present the finished visualization to the user, then invite follow-up: they can ask about any part in more detail, request a different angle or analogy, or re-run at another level (e.g. "ELI18 再讲一遍").
