@@ -1,8 +1,6 @@
 # ELI — Visual Explainer Skill
 
-Create a dead-simple, self-contained visual HTML explainer for any topic, tuned to one of four audience levels. Big pictures, very few words, inline SVG/CSS, zero external dependencies.
-
-An [Agent Skill](https://agentskills.io/), usable by any agent that supports the SKILL.md format.
+Create a dead-simple, self-contained visual HTML explainer for any topic, tuned to one of four audience levels. Big pictures, very few words, inline SVG/CSS/JS, zero external dependencies.
 
 ## Levels
 
