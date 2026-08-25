@@ -11,6 +11,16 @@ agent_created: true
 
 Create a single self-contained HTML visualization that explains a topic to a specific audience level with no prior knowledge. Use big, clear pictures and few words — text density scales with the level (see Levels); prefer simple diagrams, concrete analogies, and inline SVG/CSS/JS. Keep the mental model accurate and omit external dependencies.
 
+## Research
+
+Decide whether to search before generating:
+
+- **Stable, textbook-level topics** (basic science, timeless mechanisms) → rely on model knowledge; skip search.
+- **Time-sensitive or factual topics** (prices, versions, recent events, statistics) → search the web first, then generate.
+- **Controversial or fast-moving topics** → search and follow current consensus; prefer verified sources over priors.
+
+Accuracy first: never state numbers, dates, or claims as fact without checking when the topic is time-sensitive.
+
 ## Determining the Level
 
 Identify the audience level from the user's request:
