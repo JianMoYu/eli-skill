@@ -9,7 +9,7 @@ agent_created: true
 
 ## Overview
 
-Create a single self-contained HTML visualization that explains a topic to a specific audience level with no prior knowledge. Use big, clear pictures and very few words; prefer simple diagrams, concrete analogies, and inline SVG/CSS. Keep the mental model accurate and omit external dependencies.
+Create a single self-contained HTML visualization that explains a topic to a specific audience level with no prior knowledge. Use big, clear pictures and few words — text density scales with the level (see Levels); prefer simple diagrams, concrete analogies, and inline SVG/CSS/JS. Keep the mental model accurate and omit external dependencies.
 
 ## Determining the Level
 
@@ -24,7 +24,7 @@ If the topic itself is absent, ask for it before proceeding. If the level is gen
 
 ## Levels
 
-Adjust vocabulary, diagram complexity, and depth to match the level. A more advanced level implies more correct technical terms, more structured logic, and richer background context — while still staying visual and self-contained.
+Adjust vocabulary, diagram complexity, depth, and word count to match the level. A more advanced level implies more correct technical terms, more structured logic, and richer background context — while still staying visual and self-contained. ELI5 keeps minimal text (one idea per picture); ELI25 may use tables, numbers, and denser prose.
 
 ### ELI5 — young child
 
@@ -58,8 +58,9 @@ Adjust vocabulary, diagram complexity, and depth to match the level. A more adva
 
 Produce one self-contained HTML file. Requirements:
 
-- Inline CSS and inline SVG only — no external JS/CSS/fonts/CDN.
-- Big, legible visuals with minimal text; let the pictures carry the explanation.
+- Inline CSS, SVG, and vanilla JS only — no external JS/CSS/fonts/CDN.
+- Big, legible visuals; let the pictures carry the explanation. Text density scales with level.
+- Progressive disclosure: lead with the big picture, tuck detail behind `<details>/<summary>` or click-to-reveal so the page stays scannable at every level.
 - Visual scale, word count, and terminology must match the selected level.
 - Keep the mental model correct; simplify, never mislead.
 
@@ -76,4 +77,4 @@ Each request yields one self-contained HTML page whose vocabulary, diagram compl
 
 ## Presentation
 
-Present the finished visualization to the user.
+Present the finished visualization to the user, then invite follow-up: they can ask about any part in more detail, request a different angle or analogy, or re-run at another level (e.g. "ELI18 再讲一遍").
